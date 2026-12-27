@@ -1,0 +1,37 @@
+{
+  "video_id": "1YlGArMx_N4",
+  "inicio": 4697,
+  "fin": 4740,
+  "primeras_palabras": "A ver, ¿qué tal llevas",
+  "ultimas_palabras": "No es mi caso",
+  "correcciones": {},
+  "titulo": "Feijóo: \"Yo no sé inglés, pero sé gobernar\"",
+  "descripcion": "Jordi Wild le pregunta a Feijóo si un presidente europeo debería saber inglés en 2026. Él responde que sí, y reconoce que no es su caso.",
+  "hashtags": [
+    "feijoo",
+    "thewildproject",
+    "jordiwild",
+    "politica",
+    "ingles"
+  ],
+  "motivo": "Zona de calor alto (0.78), pregunta directa con respuesta rotunda en los primeros segundos y remate en el que admite que no cumple lo que él mismo pide.",
+  "planos": {
+    "A": {
+      "modo": "dividido",
+      "izquierda": 0.25,
+      "derecha": 0.71
+    },
+    "B": {
+      "modo": "recorte",
+      "centro": 0.52
+    },
+    "C": {
+      "modo": "recorte",
+      "centro": 0.48
+    },
+    "D": {
+      "modo": "recorte",
+      "centro": 0.61
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "idioma": "es",
+  "busquedas": [
+    "podcast entrevista",
+    "podcast completo español",
+    "entrevista exclusiva",
+    "debate"
+  ],
+  "dias": 7,
+  "duracion_minima_video_min": 10,
+  "duracion_maxima_video_min": 240,
+  "solo_creative_commons": false,
+
+  "clip_segundos_min": 20,
+  "clip_segundos_max": 60,
+
+  "bola_posicion": "inferior",
+  "bola_altura_px": 960,
+  "subtitulos": true
+}

@@ -1,0 +1,42 @@
+{
+  "inicio": 4696.91,
+  "fin": 4740.36,
+  "escenas": [
+    {
+      "desde": 0.0,
+      "plano": "A"
+    },
+    {
+      "desde": 0.7333333333333333,
+      "plano": "B"
+    },
+    {
+      "desde": 2.8,
+      "plano": "C"
+    },
+    {
+      "desde": 4.066666666666666,
+      "plano": "D"
+    },
+    {
+      "desde": 5.9,
+      "plano": "C"
+    },
+    {
+      "desde": 8.0,
+      "plano": "B"
+    },
+    {
+      "desde": 16.8,
+      "plano": "C"
+    },
+    {
+      "desde": 20.266666666666666,
+      "plano": "B"
+    },
+    {
+      "desde": 22.7,
+      "plano": "C"
+    }
+  ]
+}
